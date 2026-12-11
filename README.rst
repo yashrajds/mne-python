@@ -5,6 +5,8 @@
 MNE-Python
 ==========
 
+Personal learning fork by yashrajds. Existing MNE-Python code remains upstream. See `LEARNING_NOTES.md <https://github.com/yashrajds/mne-python/blob/main/LEARNING_NOTES.md>`_ for my study plan; original project: `mne-tools/mne-python <https://github.com/mne-tools/mne-python>`_.
+
 MNE-Python is an open-source Python package for exploring,
 visualizing, and analyzing human neurophysiological data such as MEG, EEG, sEEG,
 ECoG, and more. It includes modules for data input/output, preprocessing,
